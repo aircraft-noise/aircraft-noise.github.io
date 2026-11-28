@@ -26,6 +26,8 @@ Four stages, described in full under [Architecture](/architecture).
 
 **[Visualize](/visualization).** A 3D geospatial web application renders historic and real-time flight traffic together with noise metric contours.
 
+Open-source components are published at [github.com/aircraft-noise](https://github.com/aircraft-noise) and described under [Software](/software).
+
 <div class="card" style="border: 2px solid var(--accent); background: var(--accent-light); padding: 1.5rem; border-radius: 6px; margin: 1.5rem 0;" markdown="0">
   <p><strong>See it:</strong> the <a href="https://www.aircraft-noise.org">Geospatial Visualization application</a> shows flight traffic and noise over the San Francisco Bay Area in 3D, drawing historic trajectories from the database and real-time trajectories as they arrive.</p>
 </div>

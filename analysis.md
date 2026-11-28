@@ -29,7 +29,7 @@ Deploying sound-level monitors densely enough to measure an entire metroplex is 
 
 The FAA's Aviation Environmental Design Tool is the required software for assessment of US regulatory actions involving aircraft noise and emissions, which makes it the right prediction engine despite being built for a different use. Driving it at this scale took three pieces of work:
 
-- **Automation.** AEDT's implementation and workflows are built around desktop use through its graphical interface, which does not support automated processing of thousands of flights per day. Study creation, execution, and metric extraction had to be driven programmatically.
+- **Automation.** AEDT's implementation and workflows are built around desktop use through its graphical interface, which does not support automated processing of thousands of flights per day. Study creation, execution, and metric extraction had to be driven programmatically. [asif-gen](/software) generates its input files.
 - **Trajectory modeling.** Representing an ADS-B trajectory accurately as an AEDT flight.
 - **Validation.** Evaluating AEDT's predictions against measured noise levels.
 
