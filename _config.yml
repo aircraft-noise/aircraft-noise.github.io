@@ -1,0 +1,23 @@
+title: MONA
+description: Measurement and analysis of aircraft noise impacts
+url: "https://aircraft-noise.org"
+baseurl: ""
+
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - CLAUDE.md
+  - AGENTS.md
+  - .claude
+  - .beads
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - design
+  - _source

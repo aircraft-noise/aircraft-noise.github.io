@@ -1,0 +1,25 @@
+---
+layout: default
+title: Publications
+---
+
+# Publications
+
+## The system
+
+**A System for Measurement and Analysis of Aircraft Noise Impacts**
+Donald C. Jackson, Thomas C. Rindfleisch, Juan J. Alonso
+Department of Aeronautics & Astronautics, Stanford University
+*Engineering Proceedings* **2021**, 13, 6. <https://doi.org/10.3390/engproc2021013006>
+Presented at the 9th OpenSky Symposium, Brussels, 18-19 November 2021. Published 29 December 2021. Open access.
+
+Describes the MONA system architecture, its design, and its capabilities: the sensor controllers, the ADS-B and sound-level collection path, the Kafka and Postgres storage layer, attribution of sound to overflights, geographic aggregation, AEDT-based prediction, and visualization. It is the source for everything on this site.
+
+## A result produced with it
+
+**A large-scale validation study of aircraft noise modeling for airport arrivals**
+Thomas C. Rindfleisch, Juan J. Alonso, Donald C. Jackson, Brian C. Munguía, Nicholas W. Bowman
+*Journal of the Acoustical Society of America* **155**, 1928-1949 (2024). <https://doi.org/10.1121/10.0025276>
+Published 11 March 2024.
+
+Validating noise models at scale needs exactly what the system was built to produce: measured ground noise attributed to identified aircraft, across many flights, with the trajectory of each one known. This study is that comparison carried out for airport arrivals.

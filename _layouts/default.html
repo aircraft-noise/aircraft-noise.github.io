@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ "/assets/css/tokens.css" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/components.css" | relative_url }}">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="site-name">MONA</a>
+      <div class="nav-links">
+        <a href="/" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
+        <a href="/architecture" {% if page.url == '/architecture' %}class="active"{% endif %}>Architecture</a>
+        <a href="/measurement" {% if page.url == '/measurement' %}class="active"{% endif %}>Measurement</a>
+        <a href="/analysis" {% if page.url == '/analysis' %}class="active"{% endif %}>Analysis</a>
+        <a href="/visualization" {% if page.url == '/visualization' %}class="active"{% endif %}>Visualization</a>
+        <a href="/publications" {% if page.url == '/publications' %}class="active"{% endif %}>Publications</a>
+      </div>
+    </div>
+  </nav>
+  <div class="container">
+    {{ content }}
+  </div>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="https://github.com/aircraft-noise">GitHub</a>
+          <a href="mailto:dcj@aircraft-noise.org">Email Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>The system</h4>
+          <a href="/architecture">Architecture</a>
+          <a href="/measurement">Measurement</a>
+          <a href="/analysis">Analysis</a>
+        </div>
+        <div class="footer-col">
+          <h4>See it</h4>
+          <a href="https://www.aircraft-noise.org">Geospatial Visualization</a>
+          <a href="/publications">Publications</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 aircraft-noise.org
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
