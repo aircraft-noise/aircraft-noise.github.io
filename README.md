@@ -1,6 +1,6 @@
 # aircraft-noise.org
 
-Source for <https://aircraft-noise.org>, the MONA project site. Static Jekyll, built by GitHub Pages from Markdown, with no build step and no JavaScript.
+Source for <https://aircraft-noise.org>. The site documents the aircraft noise measurement system built by the MONA project, which is complete. Static Jekyll, built by GitHub Pages from Markdown, with no build step and no JavaScript.
 
 ## Layout
 

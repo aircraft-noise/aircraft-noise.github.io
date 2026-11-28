@@ -5,7 +5,7 @@ title: Architecture
 
 # Architecture
 
-Quantifying the noise impact of an overflight requires knowing both the trajectory of the aircraft and the resulting noise on the ground. MONA collects aircraft positions and speed over ground via ADS-B, sound levels, flight and aircraft metadata, air traffic routes and procedures, and wind and weather conditions, then joins them.
+Quantifying the noise impact of an overflight requires knowing both the trajectory of the aircraft and the resulting noise on the ground. The system collects aircraft positions and speed over ground via ADS-B, sound levels, flight and aircraft metadata, air traffic routes and procedures, and wind and weather conditions, then joins them.
 
 ## Collection
 
@@ -31,11 +31,9 @@ Flight traffic and noise metric contours are rendered by a [web application prov
 
 ## Relationship to the OpenSky Network
 
-MONA's ADS-B collection subsystem provides similar functionality to the OpenSky Network at a much smaller scale, focused on the project's specific needs. What it adds for this purpose:
+The ADS-B collection subsystem provides similar functionality to the OpenSky Network at a much smaller scale, focused on the project's specific needs. What it adds for this purpose:
 
-- Real-time access to ADS-B messages received by all MONA receivers.
+- Real-time access to ADS-B messages received by every receiver in the network.
 - Messages from all receivers aggregated, de-duplicated, segmented into flights, and stored in a local Postgres database, which gives high-performance access to flight and trajectory data.
 - Trajectories represented as PostGIS 4D LineStrings, enabling geo-temporal queries.
 - Specialized trajectory representations optimized for high-performance visualization, particularly animation.
-
-Contributing MONA's aggregated ADS-B feed to OpenSky, and receiving OpenSky messages from non-MONA receivers in the regions where MONA operates, would increase coverage for both.

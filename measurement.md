@@ -27,7 +27,7 @@ Noise is measured with Convergence Instruments sound-level monitors, connected t
 
 ADS-B positions alone do not describe a flight. The missing pieces are the arrival and departure airports, the assigned runways, the routes and procedures assigned by air traffic control, and the airframe, engine, and ownership of the aircraft.
 
-Airport information can be obtained through external APIs or inferred by comparing the first or last known ADS-B position against airport and runway locations. Assigned procedures, routes, and runways can be inferred by comparing the trajectory against the locations and sequence of waypoints and runways. Integrating the FAA's System Wide Information Management feeds, which carry this metadata directly, is an area of ongoing development; SWIM messages are ingested into Kafka topics for reliable reception.
+Airport information can be obtained through external APIs or inferred by comparing the first or last known ADS-B position against airport and runway locations. Assigned procedures, routes, and runways can be inferred by comparing the trajectory against the locations and sequence of waypoints and runways. The FAA's System Wide Information Management feeds carry this metadata directly, and SWIM messages are ingested into Kafka topics for reliable reception.
 
 Airframe, engine, and ownership come from joining the ICAO24 identifier in the ADS-B message against aircraft registration datasets: the FAA Aircraft Registry for US aircraft, and OpenSky's Aircraft Metadata Database for others.
 

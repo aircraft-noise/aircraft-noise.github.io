@@ -5,6 +5,8 @@ title: Publications
 
 # Publications
 
+Both papers come from the **Metroplex Overflight Noise Analysis project**, a collaboration with the Department of Aeronautics & Astronautics at Stanford University. MONA built the system described on this site and is complete.
+
 ## The system
 
 **A System for Measurement and Analysis of Aircraft Noise Impacts**
@@ -15,11 +17,11 @@ Presented at the 9th OpenSky Symposium, Brussels, 18-19 November 2021. Published
 
 Describes the MONA system architecture, its design, and its capabilities: the sensor controllers, the ADS-B and sound-level collection path, the Kafka and Postgres storage layer, attribution of sound to overflights, geographic aggregation, AEDT-based prediction, and visualization. It is the source for everything on this site.
 
-## A result produced with it
+## The research it produced
 
 **A large-scale validation study of aircraft noise modeling for airport arrivals**
 Thomas C. Rindfleisch, Juan J. Alonso, Donald C. Jackson, Brian C. Munguía, Nicholas W. Bowman
 *Journal of the Acoustical Society of America* **155**, 1928-1949 (2024). <https://doi.org/10.1121/10.0025276>
 Published 11 March 2024.
 
-Validating noise models at scale needs exactly what the system was built to produce: measured ground noise attributed to identified aircraft, across many flights, with the trajectory of each one known. This study is that comparison carried out for airport arrivals.
+Validating noise models at scale needs exactly what MONA was built to produce: measured ground noise attributed to identified aircraft, across many flights, with the trajectory of each one known. This study is that comparison carried out for airport arrivals, and it is the research result the project set out to make possible.
