@@ -25,3 +25,7 @@ Thomas C. Rindfleisch, Juan J. Alonso, Donald C. Jackson, Brian C. Munguía, Nic
 Published 11 March 2024.
 
 Validating noise models at scale needs exactly what MONA was built to produce: measured ground noise attributed to identified aircraft, across many flights, with the trajectory of each one known. This study is that comparison carried out for airport arrivals, and it is the research result the project set out to make possible.
+
+## Related work
+
+Thomas C. Rindfleisch keeps a body of aircraft noise work at **[Aircraft Overflight Noise in Palo Alto](https://tcracs.org/1acn-sum/)**: measurement reports from 2015 and 2016, a Palo Alto and Santa Cruz comparison, a model for the shape of an overflight sound peak, an analysis of herringbone approaches, and a historical note on where the FAA's DNL 65 dB criterion came from.
