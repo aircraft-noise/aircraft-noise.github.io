@@ -20,9 +20,9 @@ Four stages, described in full under [Architecture](/architecture).
 
 **[Measure](/measurement).** Sensor controllers deployed outdoors pair an ADS-B receiver with a sound-level monitor, so aircraft position and ground noise are captured at the same place on a common timebase.
 
-**Store.** Messages from every receiver are aggregated, de-duplicated, segmented into flights, and written to Postgres. Each flight record carries its trajectory as a PostGIS 4D LineString, which makes arbitrary spatio-temporal queries over very large numbers of flights practical.
+**Store.** Messages from every receiver are aggregated, de-duplicated, segmented into flights, and written to [Postgres](https://www.postgresql.org/). Each flight record carries its trajectory as a [PostGIS](https://postgis.net/) 4D LineString, which makes arbitrary spatio-temporal queries over very large numbers of flights practical.
 
-**[Analyze](/analysis).** Measured sound peaks are attributed to specific overflights, noise metrics are computed and aggregated over civic regions and hexagonal grids, and predictions from the FAA's Aviation Environmental Design Tool are compared against what was actually measured.
+**[Analyze](/analysis).** Measured sound peaks are attributed to specific overflights, noise metrics are computed and aggregated over civic regions and hexagonal grids, and predictions from the FAA's [Aviation Environmental Design Tool](https://aedt.faa.gov) are compared against what was actually measured.
 
 **[Visualize](/visualization).** A 3D geospatial web application renders historic and real-time flight traffic together with noise metric contours.
 

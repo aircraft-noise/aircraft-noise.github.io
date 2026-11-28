@@ -9,7 +9,7 @@ Open-source components of the system are published at **<https://github.com/airc
 
 ## asif-gen
 
-Generates ASIF files for the FAA's Aviation Environmental Design Tool. It takes a template describing the AEDT study and a JSON file of aircraft flights, with optional filters over those flights, and produces the input AEDT reads.
+Generates ASIF files for the FAA's [Aviation Environmental Design Tool](https://aedt.faa.gov). It takes a template describing the AEDT study and a JSON file of aircraft flights, with optional filters over those flights, and produces the input AEDT reads.
 
 This is the piece that makes AEDT usable at scale. As the [Analysis](/analysis) page describes, AEDT is built around desktop use through its graphical interface, so running predictions over thousands of flights means generating its inputs programmatically.
 

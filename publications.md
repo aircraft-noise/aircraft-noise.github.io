@@ -15,7 +15,7 @@ Department of Aeronautics & Astronautics, Stanford University
 *Engineering Proceedings* **2021**, 13, 6. <https://doi.org/10.3390/engproc2021013006>
 Presented at the 9th OpenSky Symposium, Brussels, 18-19 November 2021. Published 29 December 2021. Open access.
 
-Describes the MONA system architecture, its design, and its capabilities: the sensor controllers, the ADS-B and sound-level collection path, the Kafka and Postgres storage layer, attribution of sound to overflights, geographic aggregation, AEDT-based prediction, and visualization. It is the source for everything on this site.
+Describes the MONA system architecture, its design, and its capabilities: the sensor controllers, the ADS-B and sound-level collection path, the Kafka and [Postgres](https://www.postgresql.org/) storage layer, attribution of sound to overflights, geographic aggregation, AEDT-based prediction, and visualization. It is the source for everything on this site.
 
 ## The research it produced
 
