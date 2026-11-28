@@ -10,7 +10,7 @@ Both papers come from the **Metroplex Overflight Noise Analysis project**, a col
 ## The system
 
 **A System for Measurement and Analysis of Aircraft Noise Impacts**
-Donald C. Jackson, Thomas C. Rindfleisch, Juan J. Alonso
+Donald C. Jackson, [Thomas C. Rindfleisch](https://tcracs.org/), [Juan J. Alonso](https://aa.stanford.edu/people/juan-alonso)
 Department of Aeronautics & Astronautics, Stanford University
 *Engineering Proceedings* **2021**, 13, 6. <https://doi.org/10.3390/engproc2021013006>
 Presented at the 9th OpenSky Symposium, Brussels, 18-19 November 2021. Published 29 December 2021. Open access.
