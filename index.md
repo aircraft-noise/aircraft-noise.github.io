@@ -5,7 +5,7 @@ title: Home
 
 <div class="hero" markdown="0">
   <h1>aircraft-noise.org</h1>
-  <p>Measuring what aircraft overflights actually sound like on the ground, and comparing it against what the models predict.</p>
+  <p>Measuring the noise impacts of aircraft overflights on the ground, and comparing against what the models predict.</p>
 </div>
 
 ## The gap this fills
