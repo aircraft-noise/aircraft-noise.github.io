@@ -21,11 +21,13 @@ Return **four files**, nothing else:
 
 The test this has to pass: after a copy change, every page regenerates from Markdown without returning to Claude Design.
 
-## The starting point, and what must change
+## The starting point
 
-The current `assets/css` pair is **copied verbatim from grid-coordination.energy**, a sibling site. Its structure is good and worth keeping: tokens grouped into palette, type, spacing, with every component value sourced from a token and nothing hard coded.
+The `assets/css` pair began as a verbatim copy of grid-coordination.energy, a sibling site. Its structure is good and worth keeping: tokens grouped into palette, type, spacing, with every component value sourced from a token and nothing hard coded.
 
-Its identity is not transferable. The green `--accent: #2a6e3f` belongs to that site. This site needs its own hue, and the two must not be mistaken for each other.
+**The palette is already this site's own.** The accent is azure, set 2026-11-28 and measured: `--accent #1a5fb4` at 6.02:1 on `--bg`, `--accent-dark #14498a` at 8.56:1, `--accent-light #e8f0fb` carrying the accent at 5.48:1, `--accent-on-dark #7cb2ec` at 7.66:1 on the nav. Azure was chosen to stay clear of the yellow-through-red range the figures use, so chrome never reads as data, and to be unmistakable against the sibling site's green. Keep it unless there is a reason to change, and preserve the measured contrast if it moves.
+
+What remains for a design pass is everything below: the components, and the figure treatment.
 
 ## Components the pages actually use
 

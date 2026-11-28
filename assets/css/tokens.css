@@ -1,16 +1,17 @@
 /* ==========================================================================
-   Grid Coordination: design tokens
+   aircraft-noise.org: design tokens
    Every value the components layer is allowed to use lives here.
-   Derived from the seven original tokens. Nothing else may hard code a value.
+   Nothing else may hard code a value.
    ========================================================================== */
 
 :root {
 
   /* --- Palette -----------------------------------------------------------
-     Established and unchanged: --nav-bg, --nav-fg, --accent, --accent-light,
-     --bg, --fg, --border. Everything else is a neutral derived from them.
-     No second hue was added: the problems this site has are hierarchy
-     problems, and a second colour would make them worse.
+     One hue, azure, against a neutral ground. The pages carry scientific
+     figures (hexagon overflight grids, population maps, noise traces) whose
+     own colour cannot be restyled and which run yellow through red; the
+     accent stays clear of that range so chrome never reads as data.
+     Contrast measured against --bg #fafafa and --nav-bg #1a1a2e.
      ---------------------------------------------------------------------- */
 
   --nav-bg:            #1a1a2e;   /* established dark */
@@ -18,10 +19,10 @@
   --nav-fg:            #e0e0e0;   /* established nav link */
   --nav-fg-dim:        #a9acbb;   /* secondary text on dark, AA on --nav-bg */
 
-  --accent:            #2a6e3f;   /* established green */
-  --accent-dark:       #1f5330;   /* hover, and rules that need weight */
-  --accent-light:      #e8f5e9;   /* established tint */
-  --accent-on-dark:    #6dbb87;   /* the green, lifted to read on --nav-bg */
+  --accent:            #1a5fb4;   /* azure. 6.02:1 on --bg */
+  --accent-dark:       #14498a;   /* hover, and rules that need weight. 8.56:1 on --bg */
+  --accent-light:      #e8f0fb;   /* tint. --accent reads 5.48:1 on it */
+  --accent-on-dark:    #7cb2ec;   /* the azure, lifted to read on --nav-bg. 7.66:1 */
 
   --bg:                #fafafa;   /* established page */
   --surface:           #ffffff;   /* cards, table head on light */
