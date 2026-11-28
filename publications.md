@@ -5,7 +5,7 @@ title: Publications
 
 # Publications
 
-Both papers come from the **Metroplex Overflight Noise Analysis project**, a collaboration with the Department of Aeronautics & Astronautics at Stanford University. MONA built the system described on this site and is complete.
+Both papers come from the **Metroplex Overflight Noise Analysis project**, a collaboration with the [Department of Aeronautics & Astronautics](https://aa.stanford.edu) at Stanford University. MONA built the system described on this site and is complete.
 
 ## The system
 

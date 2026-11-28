@@ -37,4 +37,4 @@ The FAA [Coded Instrument Flight Procedures](https://www.faa.gov/air_traffic/fli
 
 ## Wind and weather
 
-ADS-B messages usually report ground speed but not airspeed, and airspeed is an important factor in predicting the resulting noise. Wind speed and direction come from NOAA's High-Resolution Rapid Refresh dataset; combined with the ground speed and heading from ADS-B, they give an estimated net airspeed, which defines the trajectory used for noise prediction.
+ADS-B messages usually report ground speed but not airspeed, and airspeed is an important factor in predicting the resulting noise. Wind speed and direction come from NOAA's [High-Resolution Rapid Refresh](https://rapidrefresh.noaa.gov/hrrr/) dataset; combined with the ground speed and heading from ADS-B, they give an estimated net airspeed, which defines the trajectory used for noise prediction.
